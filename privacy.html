@@ -28,7 +28,7 @@
       <article class="card">
         <span class="badge">Privacy</span>
         <h1>Privacy Policy</h1>
-        <p class="meta">Effective Date: November 26, 2026 · Hong Kong MagicMove Technology Co., Limited</p>
+        <p class="meta">Effective Date: December 8, 2026 · Hong Kong MagicMove Technology Co., Limited</p>
 
         <p>
           This Privacy Policy explains how <strong>Hong Kong MagicMove Technology Co., Limited</strong> (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) collects, uses, stores, and protects information when you use the BuddyTrack iOS application and its companion location-sharing web pages (the &ldquo;Service&rdquo;).
@@ -36,79 +36,100 @@
 
         <div class="callout">
           <p>
-            <strong>Key summary:</strong> BuddyTrack does not require an account, does not track you in the background, includes no third-party advertising or analytics SDKs, and never sells your data. Location is shared only when a recipient opens a link and explicitly grants permission in their browser.
+            <strong>Key summary:</strong> BuddyTrack does not require creating a traditional username/password account, does not sell your personal information, and only shares location or syncs linked chats with explicit consent. Cross-app advertising attribution runs only if you grant permission through Apple&rsquo;s App Tracking Transparency (ATT) prompt.
           </p>
         </div>
 
-        <h2>1. Information We Handle</h2>
+        <h2>1. Information We Collect and Process</h2>
         <ul>
           <li>
             <strong>Shared Location Data (Precise Location):</strong> When a recipient opens a BuddyTrack request link and approves browser location access, their device sends coordinates, accuracy, and timestamp to our relay server so the requester can view the check-in inside BuddyTrack. This data is used solely for app functionality, is not linked to a personal account identity, and is not used for tracking or advertising.
           </li>
           <li>
-            <strong>Request Labels:</strong> The short contact label you enter when creating a request (for example, &ldquo;Alex&rdquo; or &ldquo;Mom&rdquo;) is stored so you can recognize your own requests in the app.
+            <strong>Phone Numbers, Request Labels &amp; Authorized Chat Sync Data:</strong> When you set up a contact to check in with or link an authorized device via QR code, we process the phone number and label you enter (or choose through Apple&rsquo;s system contact picker—we do not request access to your full address book) and sync read-only chat history and status metadata from the authorized linked session so you can view it inside the app. This information is used solely for app functionality and is not used for advertising or cross-app tracking.
           </li>
           <li>
-            <strong>Anonymous Device Credential:</strong> When BuddyTrack registers with the relay service, it generates an opaque installation identifier and stores the server-issued device credential in your iOS Keychain. This ensures only your device can view or end the requests you created. We do not collect your name, email address, phone number, or Apple ID inside the app.
+            <strong>Purchase History &amp; Subscription Entitlements:</strong> When you subscribe to or restore <strong>BuddyTrack Max</strong> through the Apple App Store, we process subscription status, product identifiers, and purchase metadata to unlock features, measure product performance, and—where permitted under ATT—attribute advertising campaigns. Payment billing is handled exclusively by Apple.
           </li>
           <li>
-            <strong>Local App Preferences &amp; Place Names:</strong> Your chosen display language and cached reverse-geocoded place names are stored locally on your device using iOS <code>UserDefaults</code>. To convert received coordinates into readable place names, the app uses Apple&rsquo;s built-in <code>CoreLocation</code> geocoder (<code>CLGeocoder</code>), which is subject to Apple&rsquo;s privacy practices.
+            <strong>Device Identifiers &amp; Advertising Attribution:</strong> BuddyTrack generates an anonymous installation identifier stored in your iOS Keychain to authenticate your device with our service. If you grant permission via iOS App Tracking Transparency (ATT), device/advertising identifiers and purchase attribution events may be processed for third-party advertising measurement and analytics. You may decline ATT or revoke tracking permission at any time in iOS <em>Settings &rarr; Privacy &amp; Security &rarr; Tracking</em>.
+          </li>
+          <li>
+            <strong>Product Interaction, Crash &amp; Performance Data:</strong> In production builds, we collect de-identified product interaction events (without personal identifiers or chat content), crash diagnostics, and performance metrics to maintain stability and improve the app.
+          </li>
+          <li>
+            <strong>Customer Support, Email Address, Photos/Videos &amp; Diagnostic Logs (Optional In-App Feedback):</strong> Only when you voluntarily submit a support ticket inside BuddyTrack do we collect your contact email address, feedback message, any screenshots/photos/videos you attach, and—if you opt in—an allowlisted local diagnostic archive (up to 72 hours of sanitized app logs) strictly to investigate and respond to your support request.
+          </li>
+          <li>
+            <strong>Local App Preferences &amp; Place Names:</strong> Your chosen display language and cached reverse-geocoded place names are stored locally on your device using iOS <code>UserDefaults</code>. Converting coordinates to readable place names uses Apple&rsquo;s built-in <code>CoreLocation</code> geocoder (<code>CLGeocoder</code>).
           </li>
         </ul>
 
-        <h2>2. Information We Do Not Collect</h2>
+        <h2>2. Device Permissions</h2>
         <ul>
-          <li>BuddyTrack does <strong>not</strong> request GPS/location permission for the requester&rsquo;s own device and does not run background location tracking.</li>
-          <li>BuddyTrack does <strong>not</strong> access your Contacts, Photos, Camera, Microphone, or Calendar.</li>
-          <li>BuddyTrack does <strong>not</strong> embed third-party ad networks, behavioral analytics SDKs, or cross-app tracking frameworks.</li>
+          <li><strong>App Tracking Transparency (ATT):</strong> Requested solely to ask whether you allow advertising attribution measurement. BuddyTrack remains fully functional if you choose &ldquo;Ask App Not to Track.&rdquo;</li>
+          <li><strong>Photo Library (Add Only):</strong> Requested only when you explicitly choose to save a photo or video from a viewed chat to your iOS Photo Library. BuddyTrack does not scan or read your existing photo library.</li>
+          <li><strong>No Background GPS on Requester Device:</strong> BuddyTrack does not request continuous GPS/location permission for the requester&rsquo;s own device and does not access your Camera, Microphone, Calendar, or full Contacts list.</li>
         </ul>
 
-        <h2>3. How We Use Information</h2>
-        <p>We process the minimal technical data above strictly to:</p>
+        <h2>3. Third-Party SDKs and Service Providers</h2>
+        <p>We work with the following trusted third-party providers strictly for the purposes described above:</p>
+        <ul>
+          <li><strong>Apple Inc. (App Store / StoreKit &amp; CoreLocation):</strong> Subscription billing, entitlement verification, and reverse geocoding.</li>
+          <li><strong>Google Firebase (Crashlytics, Performance Monitoring &amp; Analytics):</strong> Production crash reporting, performance telemetry, and de-identified product analytics.</li>
+          <li><strong>Meta Platforms (Facebook SDK) &amp; Adjust GmbH:</strong> Install and purchase attribution measurement, subject to your iOS ATT choice and privacy manifest tracking domains.</li>
+          <li><strong>Relay, Sync &amp; Support Infrastructure:</strong> Encrypted HTTPS hosting for location check-in links, authorized read-only chat sync, and delivery of user-submitted in-app support tickets.</li>
+        </ul>
+
+        <h2>4. How We Use Information</h2>
         <ul>
           <li>Create, deliver, refresh, and end user-initiated location check-in sessions;</li>
-          <li>Display shared locations, timestamps, and human-readable place names in your request history; and</li>
-          <li>Protect the relay service against abuse, unauthorized access, and operational errors.</li>
+          <li>Provide authorized read-only chat sync, search, and account management features;</li>
+          <li>Validate and restore BuddyTrack Max subscriptions;</li>
+          <li>Monitor crashes, diagnose technical issues, and respond to voluntary support tickets;</li>
+          <li>Measure marketing effectiveness when you grant ATT permission; and</li>
+          <li>Protect our infrastructure against abuse, fraud, and unauthorized access.</li>
         </ul>
 
-        <h2>4. Sharing and Disclosure</h2>
+        <h2>5. Sharing and Disclosure</h2>
         <p>
-          We do not sell, rent, or trade user data. Information is shared only in these limited circumstances:
+          We do not sell your personal data. Information is shared only in these circumstances:
         </p>
         <ul>
           <li><strong>Between requester and recipient:</strong> A recipient&rsquo;s voluntarily shared location is delivered to the BuddyTrack installation that created the request link.</li>
-          <li><strong>Infrastructure &amp; Apple services:</strong> Relay hosting infrastructure that transmits encrypted HTTPS traffic, and Apple&rsquo;s geocoding service when turning coordinates into a place name.</li>
+          <li><strong>Service providers &amp; SDKs listed in Section 3:</strong> Solely to operate app functionality, diagnostics, support delivery, and—with ATT consent—ad attribution.</li>
           <li><strong>Legal compliance:</strong> When required by applicable law, court order, or to protect the safety and integrity of the Service.</li>
         </ul>
 
-        <h2>5. Data Retention and Your Controls</h2>
+        <h2>6. Data Retention and Your Controls</h2>
         <ul>
-          <li><strong>Stop sharing anytime:</strong> Recipients can stop sharing at any moment by closing the sharing page or revoking browser location permission. Requesters can end an active session directly inside BuddyTrack.</li>
-          <li><strong>Delete history:</strong> You can delete individual request records in the app at any time. Uninstalling BuddyTrack removes locally stored preferences and request history on your device.</li>
-          <li><strong>Server retention:</strong> Session records on the relay server are kept only as long as needed to support active sessions and your request list, and are removed when deleted or expired according to relay retention limits.</li>
+          <li><strong>Stop location sharing anytime:</strong> Recipients can stop sharing at any moment by closing the sharing page or revoking browser location permission. Requesters can end or delete sessions inside BuddyTrack.</li>
+          <li><strong>Disconnect linked accounts anytime:</strong> You can unlink or remove any synced contact in BuddyTrack (or unlink the device directly in WhatsApp &rarr; Linked Devices) to immediately stop syncing.</li>
+          <li><strong>Local data removal:</strong> Uninstalling BuddyTrack removes locally stored preferences, encrypted drafts, and cached history on your device.</li>
+          <li><strong>Support &amp; server retention:</strong> Relay and sync records are kept only as long as needed to provide the Service or until removed/expired. Support submissions are retained only as long as needed to resolve your inquiry.</li>
         </ul>
 
-        <h2>6. Security</h2>
+        <h2>7. Security</h2>
         <p>
-          All communication between BuddyTrack, the sharing web page, and our relay service is encrypted in transit using HTTPS/TLS. Device credentials on iOS are stored in the system Keychain.
+          All communication between BuddyTrack, the sharing web page, and our services is encrypted in transit using HTTPS/TLS. Device credentials on iOS are stored in the system Keychain, and pending local feedback drafts/attachments are encrypted on device.
         </p>
 
-        <h2>7. Children&rsquo;s Privacy</h2>
+        <h2>8. Children&rsquo;s Privacy</h2>
         <p>
-          BuddyTrack is not directed to children under 13 (or the equivalent minimum age in your jurisdiction), and we do not knowingly collect personal information from children. If you believe a child has submitted personal data to us, contact us so we can delete it promptly.
+          BuddyTrack is not directed to children under 13 (or the equivalent minimum age in your jurisdiction), and we do not knowingly collect personal information from children without appropriate parental consent. If you believe personal data was submitted improperly, contact us so we can delete it promptly.
         </p>
 
-        <h2>8. Your Privacy Rights</h2>
+        <h2>9. Your Privacy Rights</h2>
         <p>
-          Depending on your location (including the EEA, UK, California, or other jurisdictions with data protection laws), you may have rights to request access to, correction of, or deletion of personal data associated with your use of the Service. Because BuddyTrack does not collect personal accounts or emails inside the app, please include any relevant details when contacting us so we can assist you.
+          Depending on your location (including the EEA, UK, California, or other jurisdictions with data protection laws), you may have rights to request access to, correction of, deletion of, or restriction of personal data associated with your use of the Service, as well as the right to opt out of tracking via iOS ATT settings. To submit a privacy request, contact us using the email below and include relevant details (such as any email address submitted via feedback) so we can locate your records.
         </p>
 
-        <h2>9. Changes to This Policy</h2>
+        <h2>10. Changes to This Policy</h2>
         <p>
-          We may update this Privacy Policy from time to time to reflect improvements or legal requirements. Updates will be posted on this page with a revised Effective Date.
+          We may update this Privacy Policy from time to time to reflect feature updates or legal requirements. Updates will be posted on this page with a revised Effective Date.
         </p>
 
-        <h2>10. Contact Us</h2>
+        <h2>11. Contact Us</h2>
         <p>
           If you have any questions or privacy requests, please contact:<br />
           <strong>Hong Kong MagicMove Technology Co., Limited</strong><br />
